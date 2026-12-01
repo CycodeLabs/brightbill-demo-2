@@ -1,0 +1,14 @@
+{
+  "name": "brightbill",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node tools/check-security.mjs",
+    "check:code": "node tools/check-code.mjs"
+  }
+}
